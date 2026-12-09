@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-remarkable",
+	"name": "Obsidian Remarkable companion",
+	"version": "1.2.0",
+	"minAppVersion": "0.9.12",
+	"description": "Integrate the reMarkable tablet into an Obsidian workflow! Allow users to insert drawings captured from your reMarkable and sync their notes.",
+	"author": "Andrew Bonari (spartacus04)",
+	"authorUrl": "https://github.com/andrea-bonari",
+	"funding-url": "https://github.com/sponsors/spartacus04",
+	"isDesktopOnly": true
+}

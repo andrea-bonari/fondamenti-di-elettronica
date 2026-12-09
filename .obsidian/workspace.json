@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "5a1c5f8a821d815b",
+        "id": "6102bdbca69d1da6",
         "type": "tabs",
         "children": [
           {
-            "id": "1af72a44b0953905",
+            "id": "43a3e7f7ef024379",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Probabilità/Variabili aleatorie/Funzioni di variabili aleatorie.md",
+                "file": "sistemi elettronici/semiconduttori/Diodi/Diodi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Funzioni di variabili aleatorie"
-            }
-          },
-          {
-            "id": "8952da2a5598c1de",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Introduzione al corso.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Introduzione al corso"
+              "title": "Diodi"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -111,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Algebra di Boole/Reti logiche/Sintetizzazione di reti combinatorie a due livelli.md",
+                "file": "Corrente.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Sintetizzazione di reti combinatorie a due livelli"
+              "title": "Backlinks"
             }
           },
           {
@@ -166,8 +151,7 @@
               "title": "Outline of Calcolo delle probabilità"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -187,53 +171,53 @@
       "markdown-table-editor:Open Markdown Table Editor": false
     }
   },
-  "active": "8952da2a5598c1de",
+  "active": "43a3e7f7ef024379",
   "lastOpenFiles": [
+    "data/Pasted image 20261209194926.png",
+    "temp.md",
+    "sistemi elettronici/semiconduttori/Diodi/Diodi.md",
+    "sistemi elettronici/semiconduttori/Diodi/Circuiti con diodi.md",
+    "data/Pasted image 20261209193841.png",
     "index.md",
-    "Teoria dell'informazione/Teoria dell'informazione.md",
-    "Teoria dell'informazione/Codifica di sorgente.md",
-    "AAAAAPPPPPIIIII.md",
-    "Probabilità/Variabili aleatorie/Funzioni di variabili aleatorie.md",
-    "Probabilità/Variabili aleatorie/Variabili aleatorie continue multiple.md",
-    "Probabilità/Variabili aleatorie/Variabili aleatorie continue.md",
-    "Probabilità/Variabili aleatorie/Variabili aleatorie discrete.md",
-    "Probabilità/Variabili aleatorie/Variabili aleatorie discrete multiple.md",
-    "Probabilità/Variabili aleatorie/Successioni di variabili aleatorie.md",
-    "Probabilità/Probabilità condizionate.md",
-    "Stima bayesiana/Stima Bayesiana.md",
-    "Simulazioni/Simulazione di esperimenti aleatori.md",
-    "Simulazioni/Importance Sampling.md",
-    "Simulazioni/Calcolo di integrali.md",
-    "Simulazioni/Simulazione Monte Carlo.md",
-    "Stima bayesiana/Stimatore lineare a minimo errore quadratico medio.md",
-    "Probabilità/Teorema fondamentale del limite.md",
-    "data/Pasted image 20260527181649.png",
-    "data/Pasted image 20260527175045.png",
-    "data",
-    "Processi casuali/Processi di Poisson.md",
-    "Processi casuali/Processi di Bernoulli.md",
-    "Teoria dell'informazione",
-    "Stima bayesiana/Stimatori lineari/Stima LMS lineare.md",
-    "Simulazioni",
-    "Stima bayesiana/Stimatori lineari",
-    "Stima bayesiana",
-    "Probabilità/Calcolo delle probabilità.md",
+    "data/Pasted image 20261209193639.png",
+    "sistemi elettronici/semiconduttori/Semiconduttori.md",
+    "data/Pasted image 20261209193124.png",
+    "data/Pasted image 20261209192859.png",
+    "sistemi elettronici/semiconduttori/MOSFET.md",
+    "data/Pasted image 20261209192201.png",
+    "sistemi elettronici/Elettronica.md",
+    "sistemi elettronici/DAC e ADC/Campionamento.md",
+    "sistemi elettronici/DAC e ADC/Convertitori analogico-digitali.md",
     "Introduzione al corso.md",
-    "Processi casuali",
-    "Cheat sheet.md",
-    "Probabilità/Valore atteso condizionato.md",
-    "Probabilità/Calcolo combinatorio.md",
-    "Probabilità/Variabili aleatorie",
-    "Probabilità",
-    "data/Pasted image 20260117173911.png",
-    "data/Pasted image 20260117173419.png",
-    "data/Pasted image 20260117173250.png",
-    "data/Pasted image 20260114143341.png",
-    "data/Pasted image 20260114142550.png",
-    "data/Pasted image 20260114142511.png",
-    "data/Pasted image 20260114141903.png",
-    "data/Pasted image 20260114141349.png",
-    "Aritmetica",
-    "Reti logiche/Circuiti sequenziali"
+    "data/Pasted image 20261209184533.png",
+    "data/Pasted image 20261209182123.png",
+    "data/Pasted image 20261209173754.png",
+    "sistemi elettronici/Segnali elettronici.md",
+    "sistemi elettronici/DAC e ADC/Convertitori digitali-analogico.md",
+    "sistemi elettronici/DAC e ADC",
+    "elettronica analogica/Circuiti OPAMP/Multivibratore astabile.md",
+    "elettronica analogica/Circuiti OPAMP/Comparatori.md",
+    "elettronica analogica/Circuiti OPAMP",
+    "elettronica analogica/Circuiti OPAMP/Oscillatori.md",
+    "elettronica analogica/Circuiti OPAMP/Filtri.md",
+    "elettronica analogica/Circuiti OPAMP/Circuiti con OPAMP.md",
+    "elettronica analogica/Filtri",
+    "elettronica analogica/Configurazione non invertente.md",
+    "elettronica analogica/Configurazione invertente.md",
+    "elettronica analogica/Amplificatore operazionale.md",
+    "elettronica digitale/sequenziale/Memorie.md",
+    "elettronica digitale/sequenziale/Clock.md",
+    "elettronica digitale/sequenziale/Flip-flop Set-Reset.md",
+    "elettronica digitale/sequenziale/Latch Set-Reset.md",
+    "elettronica digitale/sequenziale/Bistabile.md",
+    "elettronica digitale/sequenziale",
+    "elettronica digitale/combinatoria/inverter",
+    "elettronica digitale/combinatoria",
+    "sistemi elettronici/semiconduttori",
+    "sistemi elettronici/semiconduttori/Diodi",
+    "elettronica digitale",
+    "data/Pasted image 20261209171634.png",
+    "data/Pasted image 20261209171347.png",
+    "elettronica analogica"
   ]
 }

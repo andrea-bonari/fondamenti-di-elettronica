@@ -1,0 +1,8 @@
+{
+  "reSnapPath": "/home/andrea/.local/bin/resnap",
+  "outputPath": "data",
+  "rmAddress": "remarkable",
+  "invertRemarkableImages": true,
+  "postprocessor": true,
+  "custom_postprocessor": ""
+}
