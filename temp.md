@@ -133,7 +133,7 @@ Questo crea un raddrizzatore a singola semionda
 ![[Pasted image 20261026121121.png]]
 
 Per avere questa forma è necessario che: $$V_{out}= 4.3e^{-{\frac{t}{\tau}}}$$
-Con $\tau>> T= \frac{1}{f}$.
+Con $\tau>> T= \frac{1}{f}$.to
 
 La massima variazione che avremo in uscita è detta ripple: $$\text{ripple}= \frac{\Delta V_{\max}}{V_\text{picco}}$$
 Con $\Delta V_{\max}\simeq V_\text{picco}-V_\text{picco}e^{- \frac{T}{\tau}}\simeq V_\text{picco} \frac{T}{\tau}$. Questo siccome per $\tau>> T$ si ha $\frac{T}{\tau}\to 0$.
