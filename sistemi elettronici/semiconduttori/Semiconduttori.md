@@ -5,7 +5,7 @@ Consideriamo il silicio (Si), questo appartiene al quarto gruppo della tavola pe
 
 Gli atomi di silicio possono formare dei legami covalenti, siccome atomi diversi condividono tra loro gli elettroni di valenza che possiedono.
 
-![[Pasted image 20261209173754.png|center]]
+![[Pasted image 20261209173754.png|center|248]]
 
 Tuttavia questo legame va a rompersi in temperature superiori a $20\text{ K}$, lasciando delle coppie di elettroni liberi, dette lacune. Quest'ultime possono essere viste come cariche positive, mentre gli elettroni come cariche negative.
 
