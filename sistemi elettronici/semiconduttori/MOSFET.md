@@ -17,7 +17,7 @@
 >
 >Possiamo dire che per: 
 >- $V_{GS}<V_{T}$ il mosfet è spento, e si ha: $$I_{D}=0$$
->- $V_{GS}>V_{T}$ e $V_{GD}>V_{T}$ il mosfet è in zona ohmica e si ha: $$I_{D}=2k(V_{GS}-V_{T})V_{DS}$$
+>- $V_{GS}>V_{T}$ e $V_{GD}>V_{T}$ il mosfet è in zona ohmica e si ha: $$I_{D}=2k(V_{GS}-V_{T})V_{DS}-V_{DS}^{2}$$
 >  $V_{GS}>V_{T}$ e $V_{GD}<V_{T}$ il mosfet è in zona di saturazione e si ha: $$I_{D}=k(V_{GS}-V_{T})^{2}$$
 >
 >Con: $$k= \frac{1}{2}\mu_{e}\cdot C_{\text{ox}}\cdot \frac{W}{L}$$

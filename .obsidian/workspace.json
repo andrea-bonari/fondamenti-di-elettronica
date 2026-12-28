@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "sistemi elettronici/semiconduttori/MOSFET.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "MOSFET"
             }
           }
         ]
@@ -176,6 +176,7 @@
   },
   "active": "cd66ff80db001564",
   "lastOpenFiles": [
+    "index.md",
     "sistemi elettronici/DAC e ADC/Convertitori digitali-analogico.md",
     "data/Pasted image 20261226163905.png",
     "data/Pasted image 20261226163746.png",
@@ -185,7 +186,6 @@
     "data/Pasted image 20261226162535.png",
     "data/Pasted image 20261226162222.png",
     "data/Pasted image 20261226162017.png",
-    "index.md",
     "data/Pasted image 20261226161450.png",
     "sistemi elettronici/semiconduttori/Semiconduttori.md",
     "data/Pasted image 20261226160627.png",
